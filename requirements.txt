@@ -1,0 +1,1 @@
+pandas>=2.0\nnumpy>=1.24\nyfinance>=0.2.40\nscikit-learn>=1.3\nmatplotlib>=3.7\n
